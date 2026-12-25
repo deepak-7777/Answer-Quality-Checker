@@ -4,7 +4,7 @@ Academic Answer Quality Checker is an intelligent NLP-based application designed
 
 --- 
 
-🚀 Features
+🚀 Features 
 🧠 Semantic Relevance Scoring
  
 The system compares the student answer with a model answer.
